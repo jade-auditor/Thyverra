@@ -1,0 +1,6 @@
+# JetBrains / WebStorm
+.idea/
+
+# Generated Roblox place files
+*.rbxlx
+*.rbxl

@@ -1,0 +1,114 @@
+{
+  "name": "Thyverra",
+  "tree": {
+    "$className": "DataModel",
+
+    "Workspace": {
+      "$className": "Workspace",
+      "$path": "src/Workspace",
+      "$ignoreUnknownInstances": true
+    },
+
+    "Lighting": {
+      "$className": "Lighting",
+      "$path": "src/Lighting",
+
+      "$properties": {
+        "Ambient": [0.2745098, 0.2745098, 0.2745098],
+        "Brightness": 3,
+        "ColorShift_Bottom": [0, 0, 0],
+        "ColorShift_Top": [0, 0, 0],
+        "EnvironmentDiffuseScale": 1,
+        "EnvironmentSpecularScale": 1,
+        "GlobalShadows": true,
+        "Technology": "Voxel",
+        "LightingStyle": "Soft",
+        "OutdoorAmbient": [0.2745098, 0.2745098, 0.2745098],
+        "PrioritizeLightingQuality": true,
+        "ClockTime": 14.5,
+        "GeographicLatitude": 0,
+        "ExposureCompensation": 0
+      },
+
+      "$ignoreUnknownInstances": false
+    },
+
+    "MaterialService": {
+      "$className": "MaterialService",
+      "$path": "src/MaterialService",
+      "$properties": {
+        "Use2022Materials": true
+      }
+    },
+
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "$path": "src/ReplicatedFirst",
+      "$ignoreUnknownInstances": true
+    },
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$path": "src/ReplicatedStorage",
+      "$ignoreUnknownInstances": true
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$path": "src/ServerScriptService",
+      "$ignoreUnknownInstances": true
+    },
+
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$path": "src/ServerStorage",
+      "$ignoreUnknownInstances": true
+    },
+
+    "StarterGui": {
+      "$className": "StarterGui",
+      "$path": "src/StarterGui",
+      "$ignoreUnknownInstances": true
+    },
+
+    "StarterPack": {
+      "$className": "StarterPack",
+      "$path": "src/StarterPack",
+      "$ignoreUnknownInstances": true
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+
+      "StarterCharacterScripts": {
+        "$className": "StarterCharacterScripts",
+        "$path": "src/StarterPlayer/StarterCharacterScripts",
+        "$ignoreUnknownInstances": true
+      },
+
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$path": "src/StarterPlayer/StarterPlayerScripts",
+        "$ignoreUnknownInstances": true
+      }
+    },
+
+    "Teams": {
+      "$className": "Teams",
+      "$path": "src/Teams",
+      "$ignoreUnknownInstances": true
+    },
+
+    "SoundService": {
+      "$className": "SoundService",
+      "$path": "src/SoundService",
+      "$ignoreUnknownInstances": true
+    },
+
+    "TextChatService": {
+      "$className": "TextChatService",
+      "$path": "src/TextChatService",
+      "$ignoreUnknownInstances": true
+    }
+  }
+}
